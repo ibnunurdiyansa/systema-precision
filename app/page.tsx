@@ -75,6 +75,7 @@ export default function Home() {
                                     height={400}
                                     className="w-full h-auto rounded-lg"
                                     fetchPriority="high"
+                                    loading="eager"
                                 />
                             </div>
                         </div>
@@ -134,6 +135,7 @@ export default function Home() {
                                 height={400}
                                 className="w-full h-auto rounded-lg"
                                 fetchPriority="high"
+                                loading="eager"
                             />
                         </div>
                     </div>

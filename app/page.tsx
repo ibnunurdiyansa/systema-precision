@@ -74,6 +74,7 @@ export default function Home() {
                                     width={600}
                                     height={400}
                                     className="w-full h-auto rounded-lg"
+                                    fetchPriority="high"
                                 />
                             </div>
                         </div>
@@ -132,6 +133,7 @@ export default function Home() {
                                 width={600}
                                 height={400}
                                 className="w-full h-auto rounded-lg"
+                                fetchPriority="high"
                             />
                         </div>
                     </div>
@@ -270,24 +272,39 @@ export default function Home() {
                         <div className="bg-gray-800 p-8 rounded-lg">
                             <form className="space-y-6">
                                 <div>
-                                    <label className="block text-sm font-medium mb-2">Name</label>
+                                    <label htmlFor="contact-name" className="block text-sm font-medium mb-2">
+                                        Name
+                                    </label>
                                     <input
+                                        id="contact-name"
+                                        name="name"
                                         type="text"
                                         className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                                        placeholder="Enter your name"
                                     />
                                 </div>
                                 <div>
-                                    <label className="block text-sm font-medium mb-2">Email</label>
+                                    <label htmlFor="contact-email" className="block text-sm font-medium mb-2">
+                                        Email
+                                    </label>
                                     <input
+                                        id="contact-email"
+                                        name="email"
                                         type="email"
                                         className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                                        placeholder="Enter your email"
                                     />
                                 </div>
                                 <div>
-                                    <label className="block text-sm font-medium mb-2">Message</label>
+                                    <label htmlFor="contact-message" className="block text-sm font-medium mb-2">
+                                        Message
+                                    </label>
                                     <textarea
+                                        id="contact-message"
+                                        name="message"
                                         rows={4}
-                                        className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"></textarea>
+                                        className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                                        placeholder="Enter your message"></textarea>
                                 </div>
                                 <button
                                     type="submit"

@@ -75,7 +75,7 @@ export default function ContactPage() {
                             <h3 className="text-xl font-semibold text-gray-900 mb-4">Visit Our Facility</h3>
                             <div className="bg-gray-200 rounded-lg h-64 flex items-center justify-center">
                                 <Image
-                                    src="https://placehold.co/600x400/e5e7eb/374151?text=Company+Location"
+                                    src="https://garudametalindo.co.id/id/images2/facilities_5.jpg"
                                     alt="PT Systema Precision Location"
                                     width={600}
                                     height={400}
@@ -91,11 +91,13 @@ export default function ContactPage() {
                         <form className="space-y-6">
                             <div>
                                 <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                                    Full Name
+                                    Full Name <span className="text-red-500">*</span>
                                 </label>
                                 <input
                                     type="text"
                                     id="name"
+                                    name="name"
+                                    required
                                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                                     placeholder="Enter your full name"
                                 />
@@ -103,11 +105,13 @@ export default function ContactPage() {
 
                             <div>
                                 <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                                    Email Address
+                                    Email Address <span className="text-red-500">*</span>
                                 </label>
                                 <input
                                     type="email"
                                     id="email"
+                                    name="email"
+                                    required
                                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                                     placeholder="Enter your email"
                                 />
@@ -120,6 +124,7 @@ export default function ContactPage() {
                                 <input
                                     type="tel"
                                     id="phone"
+                                    name="phone"
                                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                                     placeholder="Enter your phone number"
                                 />
@@ -127,11 +132,13 @@ export default function ContactPage() {
 
                             <div>
                                 <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-2">
-                                    Subject
+                                    Subject <span className="text-red-500">*</span>
                                 </label>
                                 <input
                                     type="text"
                                     id="subject"
+                                    name="subject"
+                                    required
                                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                                     placeholder="What is this regarding?"
                                 />
@@ -139,11 +146,13 @@ export default function ContactPage() {
 
                             <div>
                                 <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
-                                    Message
+                                    Message <span className="text-red-500">*</span>
                                 </label>
                                 <textarea
                                     id="message"
+                                    name="message"
                                     rows={5}
+                                    required
                                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                                     placeholder="Please describe your inquiry or request"></textarea>
                             </div>

@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Phone, Mail, MapPin, Shield, Award, Factory } from "lucide-react";
@@ -12,7 +11,7 @@ const products = [
         material: "SPHC PO",
         process: "Stamping, Welding",
         category: "automotive",
-        image: "/muffler.jpg",
+        image: "https://ueeshop.ly200-cdn.com/u_file/UPAW/UPAW530/2304/products/26/928f524d61.png",
     },
     {
         id: 2,
@@ -20,7 +19,7 @@ const products = [
         material: "Carbon Steel Bar",
         process: "Hot Forging, CNC",
         category: "automotive",
-        image: "/nut.jpg",
+        image: "https://top3dshop.com/image/catalog/blog/3d_printing_car_parts/3d_printing_car_parts_image1.jpg",
     },
     {
         id: 3,
@@ -28,7 +27,7 @@ const products = [
         material: "Carbon Steel",
         process: "CNC Machining",
         category: "non-automotive",
-        image: "/tank-ring.jpg",
+        image: "https://4.imimg.com/data4/XY/KY/MY-3186356/aluminum-brackets-500x500.jpg",
     },
 ];
 
@@ -70,7 +69,7 @@ export default function Home() {
                         <div className="relative">
                             <div className="bg-gray-700 rounded-lg p-8">
                                 <Image
-                                    src="https://placehold.co/600x400/444444/ffffff?text=Industrial+Manufacturing"
+                                    src="https://images.bisnis.com/posts/2023/05/02/1651942/jenis_perusahaan_istockphoto.jpg"
                                     alt="Precision manufacturing equipment"
                                     width={600}
                                     height={400}
@@ -128,7 +127,7 @@ export default function Home() {
                         </div>
                         <div className="relative">
                             <Image
-                                src="https://placehold.co/600x400/e5e7eb/374151?text=About+Us"
+                                src="https://img.harianjogja.com/posts/2023/06/10/1138188/perusahaan-ilustrasi-freepik.jpg"
                                 alt="About PT Systema Precision"
                                 width={600}
                                 height={400}
@@ -167,7 +166,7 @@ export default function Home() {
                                             <Image
                                                 src={
                                                     product.image ||
-                                                    `https://placehold.co/400x300/e5e7eb/374151?text=${product.name.replace(
+                                                    `https://ueeshop.ly200-cdn.com/u_file/UPAW/UPAW530/2304/products/26/${product.name.replace(
                                                         /\s+/g,
                                                         "+"
                                                     )}`

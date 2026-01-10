@@ -24,7 +24,7 @@ export const metadata: Metadata = {
         title: "PT. Systema Precision - CNC Machining, Metal Stamping & Hot Forging",
         description:
             "Leading manufacturer of automotive and non-automotive metal components. Specializing in CNC machining, metal stamping, and hot forging services.",
-        images: ["/og-image.jpg"],
+        images: ["https://img.harianjogja.com/posts/2023/06/10/1138188/perusahaan-ilustrasi-freepik.jpg"],
     },
 };
 

@@ -84,7 +84,7 @@ export default function AboutPage() {
                         </div>
                         <div className="relative">
                             <Image
-                                src="https://placehold.co/600x400/e5e7eb/374151?text=About+Us"
+                                src="https://img.harianjogja.com/posts/2023/06/10/1138188/perusahaan-ilustrasi-freepik.jpg"
                                 alt="About PT Systema Precision"
                                 width={600}
                                 height={400}

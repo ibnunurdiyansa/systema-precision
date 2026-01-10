@@ -9,7 +9,7 @@ const products = [
         material: "SPHC PO",
         process: "Stamping, Welding",
         category: "automotive",
-        image: "/muffler.jpg",
+        image: "https://ueeshop.ly200-cdn.com/u_file/UPAW/UPAW530/2304/products/26/928f524d61.png",
         description: "High-quality muffler component for automotive exhaust systems with precise fit and finish.",
     },
     {
@@ -18,7 +18,7 @@ const products = [
         material: "Carbon Steel Bar",
         process: "Hot Forging, CNC",
         category: "automotive",
-        image: "/nut.jpg",
+        image: "https://top3dshop.com/image/catalog/blog/3d_printing_car_parts/3d_printing_car_parts_image1.jpg",
         description:
             "Precision-engineered automotive nuts manufactured using hot forging technology for superior strength.",
     },
@@ -28,7 +28,7 @@ const products = [
         material: "Carbon Steel",
         process: "CNC Machining",
         category: "non-automotive",
-        image: "/tank-ring.jpg",
+        image: "https://4.imimg.com/data4/XY/KY/MY-3186356/aluminum-brackets-500x500.jpg",
         description: "Critical safety component for LPG tanks with precise threading and dimensional accuracy.",
     },
     {
@@ -37,7 +37,7 @@ const products = [
         material: "Aluminum Alloy",
         process: "CNC Machining",
         category: "automotive",
-        image: "/engine-bracket.jpg",
+        image: "http://hndautomotiveparts.com/cdn/shop/products/MB2740182201a_grande.jpg?v=1660203485",
         description: "Durable engine mounting solution designed for optimal vibration dampening and stability.",
     },
     {
@@ -46,7 +46,7 @@ const products = [
         material: "Stainless Steel",
         process: "CNC Machining, Heat Treatment",
         category: "non-automotive",
-        image: "/gear.jpg",
+        image: "https://www.cyner.com/images/banner-2.png",
         description: "Precision gear component for heavy industrial applications with enhanced durability.",
     },
     {
@@ -55,7 +55,7 @@ const products = [
         material: "High-Tensile Steel",
         process: "Stamping, CNC Machining",
         category: "automotive",
-        image: "/suspension-arm.jpg",
+        image: "https://img.favpng.com/24/10/16/car-ball-joint-suspension-control-arm-automobile-repair-shop-png-favpng-AhAg76ibt9X88rTLY9bsqtNTn.jpg",
         description: "Critical suspension component engineered for maximum strength and precise handling.",
     },
 ];

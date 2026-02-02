@@ -1,56 +1,72 @@
 # Factory Profile Website – Next.js (Personal Project)
 
-Project ini adalah **inisiatif pribadi** untuk meng-upgrade website pabrik tempat saya bekerja menggunakan **Next.js** dan **Tailwind CSS**.  
-Walaupun posisi saya di perusahaan adalah **bagian welding**, saya merasa website sebelumnya masih **kurang informatif dan kurang menarik secara visual**, sehingga muncul keinginan untuk membuat versi yang lebih modern dan representatif.
+Project ini merupakan **inisiatif pribadi** untuk merancang ulang (redesign) website profil perusahaan manufaktur menggunakan **Next.js** dan **Tailwind CSS**.
 
-Project ini dibuat sebagai:
+Meskipun posisi utama saya di perusahaan adalah sebagai **Welding Operator**, saya melihat bahwa website perusahaan sebelumnya masih **kurang informatif, kurang optimal secara visual, dan belum merepresentasikan kapabilitas manufaktur secara maksimal**.  
+Dari situ, saya mencoba membuat **versi website alternatif** dengan pendekatan modern sebagai bentuk eksplorasi dan pengembangan skill Front-End.
 
-- Media belajar dan eksplorasi Next.js
-- Mengembangkan skill Front-End Development
-- Contoh nyata penerapan Front-End di dunia industri manufaktur
-- Prototype alternatif website perusahaan (non-resmi)
+> ⚠️ Project ini **bukan website resmi perusahaan** dan dibuat secara **mandiri** untuk tujuan pembelajaran dan portofolio.
 
 ---
 
 ## 🏭 Latar Belakang
 
-Sebagai karyawan di industri manufaktur, saya terbiasa melihat proses produksi seperti **stamping, welding, CNC machining, dan hot forging**.  
+Sebagai karyawan di industri manufaktur, saya terbiasa dengan proses produksi seperti:
+
+- Stamping
+- Welding
+- CNC Machining
+- Hot Forging
+
 Namun dari sisi digital, website perusahaan belum sepenuhnya:
 
 - Menampilkan kapabilitas produksi
-- Menjelaskan jenis produk dengan jelas
+- Menjelaskan produk secara terstruktur
 - Memberikan kesan profesional dan modern
 
-Dari situ, saya mencoba membuat **versi website baru** dengan pendekatan:
-
-- Informasi lebih lengkap
-- Tampilan modern
-- Struktur konten yang rapi
-- Mudah dikembangkan ke tahap selanjutnya
+Project ini bertujuan untuk menghadirkan **website profil pabrik yang lebih informatif, rapi, modern, dan mudah dikembangkan ke tahap selanjutnya**.
 
 ---
 
 ## 🚀 Tech Stack
 
-- **Next.js (App Router / Client Components)**
+- **Next.js (App Router)**
 - **React**
 - **Tailwind CSS**
-- **Lucide Icons**
 - **TypeScript (partial typing)**
+- **Lucide Icons**
 
 ---
 
 ## ✨ Fitur Utama
 
-- ✅ Landing Page (Hero, Statistik, CTA)
-- ✅ Profil Perusahaan (About, Visi & Misi, Milestone, Sertifikasi)
+- ✅ Landing Page modern (Hero, Statistik, CTA)
+- ✅ Profil Perusahaan
+    - About Us
+    - Visi & Misi
+    - Sertifikasi
 - ✅ Halaman Produk
     - Automotive Parts
     - Non-Automotive Parts
-- ✅ Detail produk (material, process, description)
-- ✅ Contact Section + Form UI
+- ✅ Detail Produk (material, proses, deskripsi)
+- ✅ Section Kontak + UI Form
 - ✅ Responsive Design (Desktop & Mobile)
 - ✅ Struktur siap dikembangkan ke API / CMS
+
+---
+
+## ⚡ Performa & Kualitas
+
+Website ini memperoleh **skor sempurna Lighthouse (100%)** di seluruh kategori:
+
+- 🟢 **Performance**: 100
+- 🟢 **Accessibility**: 100
+- 🟢 **Best Practices**: 100
+- 🟢 **SEO**: 100
+
+Dioptimalkan untuk kecepatan, aksesibilitas, dan kesiapan SEO.
+
+![lighthouse](public/screenshots/lighthouse.png)
 
 ---
 
@@ -73,14 +89,14 @@ Dari situ, saya mencoba membuat **versi website baru** dengan pendekatan:
 
 ## ⚠️ Catatan Penting
 
-- Project ini bukan website resmi perusahaan
-- Data, gambar, dan konten digunakan sebagai contoh / simulasi
-- Dibuat untuk tujuan belajar, eksplorasi, dan pengembangan skill
+- Project ini **bukan website resmi perusahaan**
+- Data, gambar, dan konten digunakan sebagai **contoh / simulasi**
+- Dibuat untuk tujuan **belajar, eksplorasi, dan pengembangan skill Front-End**
 
 ---
 
 ## 👤 Author
 
-**Ibnu Nurdiyansa**
-Welding Operator | Front-End Enthusiast
-Personal learning project
+**Ibnu Nurdiyansa**  
+Welding Operator | Front-End Enthusiast  
+Personal Learning & Portfolio Project

@@ -172,7 +172,7 @@ export default function Home() {
                                                     product.image ||
                                                     `https://ueeshop.ly200-cdn.com/u_file/UPAW/UPAW530/2304/products/26/${product.name.replace(
                                                         /\s+/g,
-                                                        "+"
+                                                        "+",
                                                     )}`
                                                 }
                                                 alt={product.name}
@@ -217,7 +217,7 @@ export default function Home() {
                                                     product.image ||
                                                     `https://placehold.co/400x300/e5e7eb/374151?text=${product.name.replace(
                                                         /\s+/g,
-                                                        "+"
+                                                        "+",
                                                     )}`
                                                 }
                                                 alt={product.name}

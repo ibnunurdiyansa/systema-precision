@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Factory Profile Website – Next.js (Personal Project)
 
-## Getting Started
+Project ini adalah **inisiatif pribadi** untuk meng-upgrade website pabrik tempat saya bekerja menggunakan **Next.js** dan **Tailwind CSS**.  
+Walaupun posisi saya di perusahaan adalah **bagian welding**, saya merasa website sebelumnya masih **kurang informatif dan kurang menarik secara visual**, sehingga muncul keinginan untuk membuat versi yang lebih modern dan representatif.
 
-First, run the development server:
+Project ini dibuat sebagai:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Media belajar dan eksplorasi Next.js
+- Mengembangkan skill Front-End Development
+- Contoh nyata penerapan Front-End di dunia industri manufaktur
+- Prototype alternatif website perusahaan (non-resmi)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🏭 Latar Belakang
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Sebagai karyawan di industri manufaktur, saya terbiasa melihat proses produksi seperti **stamping, welding, CNC machining, dan hot forging**.  
+Namun dari sisi digital, website perusahaan belum sepenuhnya:
 
-## Learn More
+- Menampilkan kapabilitas produksi
+- Menjelaskan jenis produk dengan jelas
+- Memberikan kesan profesional dan modern
 
-To learn more about Next.js, take a look at the following resources:
+Dari situ, saya mencoba membuat **versi website baru** dengan pendekatan:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Informasi lebih lengkap
+- Tampilan modern
+- Struktur konten yang rapi
+- Mudah dikembangkan ke tahap selanjutnya
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🚀 Tech Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Next.js (App Router / Client Components)**
+- **React**
+- **Tailwind CSS**
+- **Lucide Icons**
+- **TypeScript (partial typing)**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## ✨ Fitur Utama
+
+- ✅ Landing Page (Hero, Statistik, CTA)
+- ✅ Profil Perusahaan (About, Visi & Misi, Milestone, Sertifikasi)
+- ✅ Halaman Produk
+    - Automotive Parts
+    - Non-Automotive Parts
+- ✅ Detail produk (material, process, description)
+- ✅ Contact Section + Form UI
+- ✅ Responsive Design (Desktop & Mobile)
+- ✅ Struktur siap dikembangkan ke API / CMS
+
+---
+
+## 📦 Struktur Halaman
+
+- `/` → Home
+- `/products` → Daftar Produk
+- `/about` → Profil Perusahaan
+- `/contact` → Kontak & Form
+
+---
+
+## 📸 Screenshot
+
+![Home](public/screenshots/home.png)
+
+![Products](public/screenshots/products.png)
+
+---
+
+## ⚠️ Catatan Penting
+
+- Project ini bukan website resmi perusahaan
+- Data, gambar, dan konten digunakan sebagai contoh / simulasi
+- Dibuat untuk tujuan belajar, eksplorasi, dan pengembangan skill
+
+---
+
+## 👤 Author
+
+**Ibnu Nurdiyansa**
+Welding Operator | Front-End Enthusiast
+Personal learning project
